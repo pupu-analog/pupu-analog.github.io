@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "images": {
+    "https://pupu-analog.github.io/images/masthead.svg": {
+      "updatedAt": "2026-11-26T14:20:28.581Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1200,
+        "height": 180
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          214.6497,
+          37.0031,
+          25.1345,
+          0.9647
+        ]
+      }
+    }
+  }
+}
