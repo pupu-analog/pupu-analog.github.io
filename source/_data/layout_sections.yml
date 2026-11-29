@@ -1,11 +1,30 @@
-# Layout页配置（/layout/）
-# 布局与书籍页一致：每个分类一组条目，每条独占一行；条目可选 reading / reading_url 追加「阅读整理」。
+# Layout 页配置（/layout/）
+# 布局同书籍页：每个分类一组条目，每条独占一行；条目链接到站内 md 落地页 /layout/<id>/。
 
 sections:
-  - key: layout-basics
-    title: 版图基础
+  - key: matching
+    title: "匹配"
     items:
-      - name: "版图设计流程"
-        url: "https://www.google.com/search?q=layout+design+flow+CMOS+analog"
-      - name: "匹配与对称性布局"
-        url: "https://www.google.com/search?q=layout+matching+symmetry+analog+CMOS"
+      - name: "匹配画法(对管，电阻整列，电容阵列)"
+        url: /layout/matching/
+
+  - key: non-ideal-effects
+    title: "非理想效应"
+    items:
+      - name: "STI、WPE、氢化效应、应力、天线、过流能力"
+        url: /layout/non-ideal-effects/
+
+  - key: power-mos
+    title: "大功率MOS管"
+    items:
+      - name: "Power FET 画法和 rdson值"
+        url: /layout/power-mos/
+
+  - key: others
+    title: "其它"
+    items:
+      - name: "Searing(裂崩)、PAD(dummy layer)"
+        url: /layout/searing-pad/
+      - name: "buffer驱动能力"
+        url: /layout/buffer-drive/
+

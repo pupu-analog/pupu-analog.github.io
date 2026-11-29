@@ -1,0 +1,55 @@
+# 质量页配置（/quality/）
+# 布局同书籍页：每个分类一组条目，每条独占一行；条目链接到站内 md 落地页 /quality/<id>/。
+
+sections:
+  - key: reliability-test
+    title: 可靠性试验
+    items:
+      - name: "芯片可靠性试验: HTOL、LTOL、TC、EFR"
+        url: /quality/chip-reliability-test/
+      - name: 封装可靠性实验
+        url: /quality/package-reliability-test/
+
+  - key: standard-test
+    title: 标准测试
+    items:
+      - name: ESD
+        url: /quality/esd-test/
+      - name: LU
+        url: /quality/latch-up-test/
+      - name: EMC
+        url: /quality/emc-test/
+      - name: ISO76373
+        url: /quality/iso76373/
+
+  - key: yield
+    title: 良率提高
+    items:
+      - name: 量产数据分析
+        url: /quality/yield-data-analysis/
+
+  - key: zero-defect
+    title: 零缺陷设计
+    items:
+      - name: "MIM defect、MOM defect"
+        url: /quality/mim-mom-defect/
+      - name: 走线短路
+        url: /quality/routing-short/
+      - name: corn defect
+        url: /quality/corn-defect/
+      - name: "OVST，Burn-In"
+        url: /quality/ovst-burn-in/
+      - name: "FMEA & FMEDA"
+        url: /quality/fmea-fmeda/
+
+  - key: functional-safety
+    title: 功能安全
+    items:
+      - name: ISO26262
+        url: /quality/iso26262/
+
+  - key: failure-analysis
+    title: 失效分析
+    items:
+      - name: "EMMI、OB、thermal、切片、IR、decap、EDX、probe、nanoprobe"
+        url: /quality/failure-analysis/

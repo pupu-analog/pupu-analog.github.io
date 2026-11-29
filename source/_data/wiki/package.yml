@@ -8,5 +8,12 @@ navigation:
   tree:
     '总览':
       - index
+    '封装形式': []
+    '打线形式':
+      - package-form
+    '散热考虑':
+      - thermal
+    '耐压考虑':
+      - voltage
 listing:
   order: 9

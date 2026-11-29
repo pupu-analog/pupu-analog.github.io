@@ -10,5 +10,5 @@ active_menu: device-process
 ---
 
 <div class="guide-home">
-  {% wiki_sections devices_sections %}
+  {% book_sections device_process_sections %}
 </div>

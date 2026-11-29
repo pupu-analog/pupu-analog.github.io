@@ -8,5 +8,18 @@ navigation:
   tree:
     '总览':
       - index
+    '匹配':
+      - matching
+    '非理想效应':
+      - non-ideal-effects
+    '大功率MOS管':
+      - power-mos
+    '其它':
+      - searing-pad
+      - buffer-drive
+    '后端':
+      - post-layout-netlist
+      - rdl
+      - verilog-to-schematic
 listing:
   order: 8

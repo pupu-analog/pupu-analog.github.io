@@ -10,5 +10,5 @@ active_menu: simulation
 ---
 
 <div class="guide-home">
-  {% wiki_sections tools_sections %}
+  {% book_sections simulation_sections %}
 </div>

@@ -10,5 +10,5 @@ active_menu: package
 ---
 
 <div class="guide-home">
-  {% book_sections package_sections %}
+  {% book_sections package_sections_v2 %}
 </div>

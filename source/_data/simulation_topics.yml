@@ -1,0 +1,172 @@
+# 仿真页落地页配置（与书籍页布局一致：多个子分类，每个分类多个条目）
+# 条目 id 对应 source/simulation/<id>.md 页面。
+
+topics:
+  specture-rf:
+    title: "specture -RF"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "specture -RF 基本原理"
+            url: "https://www.google.com/search?q=Cadence+Spectre+RF+simulation+basics"
+          - name: "specture -RF 关键参数"
+            url: "https://www.google.com/search?q=Cadence+Spectre+RF+simulation+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "specture -RF 设计实例"
+            url: "https://www.google.com/search?q=Cadence+Spectre+RF+simulation+design+example"
+
+  high-z-check:
+    title: "High-Z check"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "High-Z check 基本原理"
+            url: "https://www.google.com/search?q=High-Z+check+IC+simulation+basics"
+          - name: "High-Z check 关键参数"
+            url: "https://www.google.com/search?q=High-Z+check+IC+simulation+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "High-Z check 设计实例"
+            url: "https://www.google.com/search?q=High-Z+check+IC+simulation+design+example"
+
+  aging-simulation:
+    title: "aging simulation"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "aging simulation 基本原理"
+            url: "https://www.google.com/search?q=aging+simulation+IC+reliability+Cadence+basics"
+          - name: "aging simulation 关键参数"
+            url: "https://www.google.com/search?q=aging+simulation+IC+reliability+Cadence+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "aging simulation 设计实例"
+            url: "https://www.google.com/search?q=aging+simulation+IC+reliability+Cadence+design+example"
+
+  esd-simulation:
+    title: "ESD simulation"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "ESD simulation 基本原理"
+            url: "https://www.google.com/search?q=ESD+simulation+IC+TCAD+basics"
+          - name: "ESD simulation 关键参数"
+            url: "https://www.google.com/search?q=ESD+simulation+IC+TCAD+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "ESD simulation 设计实例"
+            url: "https://www.google.com/search?q=ESD+simulation+IC+TCAD+design+example"
+
+  latch-up-simulation:
+    title: "Latch-Up simulation"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "Latch-Up simulation 基本原理"
+            url: "https://www.google.com/search?q=latch-up+simulation+IC+basics"
+          - name: "Latch-Up simulation 关键参数"
+            url: "https://www.google.com/search?q=latch-up+simulation+IC+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "Latch-Up simulation 设计实例"
+            url: "https://www.google.com/search?q=latch-up+simulation+IC+design+example"
+
+  polas:
+    title: "polas"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "polas 基本原理"
+            url: "https://www.google.com/search?q=polas+simulation+IC+basics"
+          - name: "polas 关键参数"
+            url: "https://www.google.com/search?q=polas+simulation+IC+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "polas 设计实例"
+            url: "https://www.google.com/search?q=polas+simulation+IC+design+example"
+
+  soa-check:
+    title: "SOA check"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "SOA check 基本原理"
+            url: "https://www.google.com/search?q=SOA+check+power+MOS+simulation+basics"
+          - name: "SOA check 关键参数"
+            url: "https://www.google.com/search?q=SOA+check+power+MOS+simulation+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "SOA check 设计实例"
+            url: "https://www.google.com/search?q=SOA+check+power+MOS+simulation+design+example"
+
+  em-rmir-simulation:
+    title: "EM/RMIR simulation"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "EM/RMIR simulation 基本原理"
+            url: "https://www.google.com/search?q=EM+RMIR+simulation+IC+Cadence+basics"
+          - name: "EM/RMIR simulation 关键参数"
+            url: "https://www.google.com/search?q=EM+RMIR+simulation+IC+Cadence+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "EM/RMIR simulation 设计实例"
+            url: "https://www.google.com/search?q=EM+RMIR+simulation+IC+Cadence+design+example"
+
+  spice-model-include:
+    title: "spice model include"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "spice model include 基本原理"
+            url: "https://www.google.com/search?q=spice+model+include+simulation+basics"
+          - name: "spice model include 关键参数"
+            url: "https://www.google.com/search?q=spice+model+include+simulation+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "spice model include 设计实例"
+            url: "https://www.google.com/search?q=spice+model+include+simulation+design+example"
+
+  simulation-debug:
+    title: "simulation debug"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "simulation debug 基本原理"
+            url: "https://www.google.com/search?q=simulation+debug+Cadence+Spectre+basics"
+          - name: "simulation debug 关键参数"
+            url: "https://www.google.com/search?q=simulation+debug+Cadence+Spectre+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "simulation debug 设计实例"
+            url: "https://www.google.com/search?q=simulation+debug+Cadence+Spectre+design+example"
+
+  bsim-model:
+    title: "BSIM model"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "BSIM model 基本原理"
+            url: "https://www.google.com/search?q=BSIM+model+SPICE+MOS+basics"
+          - name: "BSIM model 关键参数"
+            url: "https://www.google.com/search?q=BSIM+model+SPICE+MOS+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "BSIM model 设计实例"
+            url: "https://www.google.com/search?q=BSIM+model+SPICE+MOS+design+example"
+
+  spice-model:
+    title: "spice model"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "spice model 基本原理"
+            url: "https://www.google.com/search?q=SPICE+model+IC+simulation+basics"
+          - name: "spice model 关键参数"
+            url: "https://www.google.com/search?q=SPICE+model+IC+simulation+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "spice model 设计实例"
+            url: "https://www.google.com/search?q=SPICE+model+IC+simulation+design+example"
+

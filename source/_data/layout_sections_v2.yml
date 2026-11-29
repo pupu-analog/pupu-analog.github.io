@@ -1,0 +1,40 @@
+# Layout 页配置（/layout/）
+# 布局同书籍页：每个分类一组条目，每条独占一行；条目链接到站内 md 落地页 /layout/<id>/。
+# 数据文件名带 v2 后缀，避免 Hexo 数据缓存导致分类页不刷新。
+
+sections:
+  - key: matching
+    title: "匹配"
+    items:
+      - name: "匹配画法(对管，电阻整列，电容阵列)"
+        url: /layout/matching/
+
+  - key: non-ideal-effects
+    title: "非理想效应"
+    items:
+      - name: "STI、WPE、氢化效应、应力、天线、过流能力"
+        url: /layout/non-ideal-effects/
+
+  - key: power-mos
+    title: "大功率MOS管"
+    items:
+      - name: "Power FET 画法和 rdson值"
+        url: /layout/power-mos/
+
+  - key: others
+    title: "其它"
+    items:
+      - name: "Searing(裂崩)、PAD(dummy layer)"
+        url: /layout/searing-pad/
+      - name: "buffer驱动能力"
+        url: /layout/buffer-drive/
+
+  - key: back-end
+    title: "后端"
+    items:
+      - name: "抽后仿网标"
+        url: /layout/post-layout-netlist/
+      - name: "RDL"
+        url: /layout/rdl/
+      - name: "verilog to schematic"
+        url: /layout/verilog-to-schematic/

@@ -1,0 +1,60 @@
+# 器件工艺页配置（/device-process/）
+# 布局同书籍页：每个分类一组条目，每条独占一行；条目链接到站内 md 落地页 /device-process/<id>/。
+
+sections:
+  - key: devices
+    title: "器件"
+    items:
+      - name: "电阻"
+        url: /device-process/resistor/
+      - name: "电容"
+        url: /device-process/capacitor/
+      - name: "BJT"
+        url: /device-process/bjt/
+      - name: "CMOS"
+        url: /device-process/cmos/
+      - name: "native mos"
+        url: /device-process/native-mos/
+      - name: "lvt(复用高压drift)"
+        url: /device-process/lvt/
+      - name: "高压MOS"
+        url: /device-process/hv-mos/
+      - name: "zenze"
+        url: /device-process/zenze/
+      - name: "power diode"
+        url: /device-process/power-diode/
+      - name: "肖特基二极管"
+        url: /device-process/schottky-diode/
+      - name: "JFET"
+        url: /device-process/jfet/
+
+  - key: process
+    title: "工艺"
+    items:
+      - name: "BCD"
+        url: /device-process/bcd/
+      - name: "DTI"
+        url: /device-process/dti/
+      - name: "SOI"
+        url: /device-process/soi/
+      - name: "后道"
+        url: /device-process/backend/
+      - name: "RDL"
+        url: /device-process/rdl/
+      - name: "PI(爬胶)"
+        url: /device-process/pi/
+
+  - key: non-ideal
+    title: "非理想性"
+    items:
+      - name: "TDDB"
+        url: /device-process/tddb/
+      - name: "HCI"
+        url: /device-process/hci/
+      - name: "DIBL"
+        url: /device-process/dibl/
+      - name: "NBTI"
+        url: /device-process/nbti/
+      - name: "SOA(ESOA(雪崩耐量) & Switching SOA)"
+        url: /device-process/soa/
+

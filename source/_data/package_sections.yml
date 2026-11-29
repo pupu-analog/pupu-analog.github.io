@@ -1,11 +1,22 @@
 # 封装页配置（/package/）
-# 布局与书籍页一致：每个分类一组条目，每条独占一行；条目可选 reading / reading_url 追加「阅读整理」。
+# 布局同书籍页：每个分类一组条目，每条独占一行；条目链接到站内 md 落地页 /package/<id>/。
 
 sections:
-  - key: package-basics
-    title: 封装基础
+  - key: package-form
+    title: "封装形式"
     items:
-      - name: "封装类型与选型"
-        url: "https://www.google.com/search?q=IC+package+types+selection"
-      - name: "封装寄生参数"
-        url: "https://www.google.com/search?q=package+parasitic+parameters+analog+IC"
+      - name: "打线、单bond"
+        url: /package/package-form/
+
+  - key: thermal
+    title: "散热考虑"
+    items:
+      - name: "热阻、散热盘、导电胶(散热和导电能力)、背晶"
+        url: /package/thermal/
+
+  - key: voltage
+    title: "耐压考虑"
+    items:
+      - name: "爬电距离"
+        url: /package/voltage/
+

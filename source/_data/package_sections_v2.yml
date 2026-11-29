@@ -1,0 +1,26 @@
+# 封装页配置（/package/）
+# 布局同书籍页：每个分类一组条目，每条独占一行；条目链接到站内 md 落地页 /package/<id>/。
+# 数据文件名带 v2 后缀，避免 Hexo 数据缓存导致分类页不刷新。
+
+sections:
+  - key: package-form
+    title: "封装形式"
+    items: []
+
+  - key: bonding-form
+    title: "打线形式"
+    items:
+      - name: "单bond"
+        url: /package/package-form/
+
+  - key: thermal
+    title: "散热考虑"
+    items:
+      - name: "热阻、散热盘、导电胶(散热和导电能力)、背晶"
+        url: /package/thermal/
+
+  - key: voltage
+    title: "耐压考虑"
+    items:
+      - name: "爬电距离"
+        url: /package/voltage/

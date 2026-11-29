@@ -1,0 +1,46 @@
+# 封装页落地页配置（与书籍页布局一致：多个子分类，每个分类多个条目）
+# 条目 id 对应 source/package/<id>.md 页面。
+
+topics:
+  package-form:
+    title: "单bond"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "打线、单bond 基本原理"
+            url: "https://www.google.com/search?q=IC+package+wire+bonding+single+bond+basics"
+          - name: "打线、单bond 关键参数"
+            url: "https://www.google.com/search?q=IC+package+wire+bonding+single+bond+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "打线、单bond 设计实例"
+            url: "https://www.google.com/search?q=IC+package+wire+bonding+single+bond+design+example"
+
+  thermal:
+    title: "热阻、散热盘、导电胶(散热和导电能力)、背晶"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "热阻、散热盘、导电胶(散热和导电能力)、背晶 基本原理"
+            url: "https://www.google.com/search?q=IC+package+thermal+resistance+heat+sink+conductive+adhesive+die+attach+basics"
+          - name: "热阻、散热盘、导电胶(散热和导电能力)、背晶 关键参数"
+            url: "https://www.google.com/search?q=IC+package+thermal+resistance+heat+sink+conductive+adhesive+die+attach+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "热阻、散热盘、导电胶(散热和导电能力)、背晶 设计实例"
+            url: "https://www.google.com/search?q=IC+package+thermal+resistance+heat+sink+conductive+adhesive+die+attach+design+example"
+
+  voltage:
+    title: "爬电距离"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "爬电距离 基本原理"
+            url: "https://www.google.com/search?q=IC+package+creepage+distance+voltage+isolation+basics"
+          - name: "爬电距离 关键参数"
+            url: "https://www.google.com/search?q=IC+package+creepage+distance+voltage+isolation+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "爬电距离 设计实例"
+            url: "https://www.google.com/search?q=IC+package+creepage+distance+voltage+isolation+design+example"
+

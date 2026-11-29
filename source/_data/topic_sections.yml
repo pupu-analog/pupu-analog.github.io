@@ -101,3 +101,28 @@ sections:
     topics:
       - name: 短路保护
         id: short-circuit-protection
+
+  - key: matching
+    title: 匹配
+    items:
+      - name: 快速计算、仿真model
+        url: https://www.google.com/search?q=IC+matching+quick+calculation+simulation+model
+    topics: []
+
+  - key: noise
+    title: 噪声
+    items:
+      - name: 热噪声、1/f噪声
+        url: https://www.google.com/search?q=thermal+noise+flicker+noise+1%2Ff+analog+IC
+      - name: phase noise
+        url: https://www.google.com/search?q=phase+noise+oscillator+analog+IC
+      - name: 快速计算、仿真 model
+        url: https://www.google.com/search?q=noise+quick+calculation+simulation+model+analog+IC
+    topics: []
+
+  - key: sub-coupling
+    title: sub coupling
+    items:
+      - name: 寄生NPN、寄生PNP、寄生PNPN
+        url: https://www.google.com/search?q=parasitic+NPN+PNP+PNPN+substrate+coupling+CMOS
+    topics: []

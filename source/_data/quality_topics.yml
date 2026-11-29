@@ -1,0 +1,200 @@
+# 质量页落地页配置（与书籍页布局一致：多个子分类，每个分类多个条目）
+# 条目 id 对应 source/quality/<id>.md 页面。
+
+topics:
+
+  chip-reliability-test:
+    title: "芯片可靠性试验: HTOL、LTOL、TC、EFR"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "芯片可靠性试验 基本原理"
+            url: "https://www.google.com/search?q=HTOL+LTOL+temperature+cycling+EFR+semiconductor+reliability+test+basics"
+          - name: "芯片可靠性试验 关键参数"
+            url: "https://www.google.com/search?q=HTOL+LTOL+temperature+cycling+EFR+semiconductor+reliability+test+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "芯片可靠性试验 设计实例"
+            url: "https://www.google.com/search?q=HTOL+LTOL+temperature+cycling+EFR+semiconductor+reliability+test+design+example"
+
+  package-reliability-test:
+    title: "封装可靠性实验"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "封装可靠性实验 基本原理"
+            url: "https://www.google.com/search?q=IC+package+reliability+test+JEDEC+basics"
+          - name: "封装可靠性实验 关键参数"
+            url: "https://www.google.com/search?q=IC+package+reliability+test+JEDEC+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "封装可靠性实验 设计实例"
+            url: "https://www.google.com/search?q=IC+package+reliability+test+JEDEC+design+example"
+
+  esd-test:
+    title: "ESD"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "ESD 静电放电测试 基本原理"
+            url: "https://www.google.com/search?q=ESD+ESD+immunity+test+IC+JEDEC+JS-001+basics"
+          - name: "ESD 静电放电测试 关键参数"
+            url: "https://www.google.com/search?q=ESD+ESD+immunity+test+IC+JEDEC+JS-001+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "ESD 静电放电测试 设计实例"
+            url: "https://www.google.com/search?q=ESD+ESD+immunity+test+IC+JEDEC+JS-001+design+example"
+
+  latch-up-test:
+    title: "LU"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "Latch-Up 闩锁测试 基本原理"
+            url: "https://www.google.com/search?q=latch+up+test+JEDEC+JESD78+IC+basics"
+          - name: "Latch-Up 闩锁测试 关键参数"
+            url: "https://www.google.com/search?q=latch+up+test+JEDEC+JESD78+IC+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "Latch-Up 闩锁测试 设计实例"
+            url: "https://www.google.com/search?q=latch+up+test+JEDEC+JESD78+IC+design+example"
+
+  emc-test:
+    title: "EMC"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "EMC 电磁兼容测试 基本原理"
+            url: "https://www.google.com/search?q=EMC+electromagnetic+compatibility+test+IC+basics"
+          - name: "EMC 电磁兼容测试 关键参数"
+            url: "https://www.google.com/search?q=EMC+electromagnetic+compatibility+test+IC+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "EMC 电磁兼容测试 设计实例"
+            url: "https://www.google.com/search?q=EMC+electromagnetic+compatibility+test+IC+design+example"
+
+  iso76373:
+    title: "ISO76373"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "ISO 7637-3 测试 基本原理"
+            url: "https://www.google.com/search?q=ISO+7637-3+electrical+transient+immunity+automotive+basics"
+          - name: "ISO 7637-3 测试 关键参数"
+            url: "https://www.google.com/search?q=ISO+7637-3+electrical+transient+immunity+automotive+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "ISO 7637-3 测试 设计实例"
+            url: "https://www.google.com/search?q=ISO+7637-3+electrical+transient+immunity+automotive+design+example"
+
+  yield-data-analysis:
+    title: "量产数据分析"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "量产数据分析 基本原理"
+            url: "https://www.google.com/search?q=yield+data+analysis+semiconductor+manufacturing+basics"
+          - name: "量产数据分析 关键参数"
+            url: "https://www.google.com/search?q=yield+data+analysis+semiconductor+manufacturing+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "量产数据分析 设计实例"
+            url: "https://www.google.com/search?q=yield+data+analysis+semiconductor+manufacturing+design+example"
+
+  mim-mom-defect:
+    title: "MIM defect、MOM defect"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "MIM/MOM 缺陷 基本原理"
+            url: "https://www.google.com/search?q=MIM+MOM+capacitor+defect+analog+IC+basics"
+          - name: "MIM/MOM 缺陷 关键参数"
+            url: "https://www.google.com/search?q=MIM+MOM+capacitor+defect+analog+IC+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "MIM/MOM 缺陷 设计实例"
+            url: "https://www.google.com/search?q=MIM+MOM+capacitor+defect+analog+IC+design+example"
+
+  routing-short:
+    title: "走线短路"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "走线短路 基本原理"
+            url: "https://www.google.com/search?q=routing+short+circuit+defect+IC+layout+basics"
+          - name: "走线短路 关键参数"
+            url: "https://www.google.com/search?q=routing+short+circuit+defect+IC+layout+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "走线短路 设计实例"
+            url: "https://www.google.com/search?q=routing+short+circuit+defect+IC+layout+design+example"
+
+  corn-defect:
+    title: "corn defect"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "Corn 缺陷 基本原理"
+            url: "https://www.google.com/search?q=corner+defect+semiconductor+layout+basics"
+          - name: "Corn 缺陷 关键参数"
+            url: "https://www.google.com/search?q=corner+defect+semiconductor+layout+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "Corn 缺陷 设计实例"
+            url: "https://www.google.com/search?q=corner+defect+semiconductor+layout+design+example"
+
+  ovst-burn-in:
+    title: "OVST，Burn-In"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "OVST 与 Burn-In 基本原理"
+            url: "https://www.google.com/search?q=over+voltage+stress+test+burn+in+semiconductor+reliability+basics"
+          - name: "OVST 与 Burn-In 关键参数"
+            url: "https://www.google.com/search?q=over+voltage+stress+test+burn+in+semiconductor+reliability+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "OVST 与 Burn-In 设计实例"
+            url: "https://www.google.com/search?q=over+voltage+stress+test+burn+in+semiconductor+reliability+design+example"
+
+  fmea-fmeda:
+    title: "FMEA & FMEDA"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "FMEA 与 FMEDA 基本原理"
+            url: "https://www.google.com/search?q=FMEA+FMEDA+failure+mode+effects+analysis+functional+safety+basics"
+          - name: "FMEA 与 FMEDA 关键参数"
+            url: "https://www.google.com/search?q=FMEA+FMEDA+failure+mode+effects+analysis+functional+safety+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "FMEA 与 FMEDA 设计实例"
+            url: "https://www.google.com/search?q=FMEA+FMEDA+failure+mode+effects+analysis+functional+safety+design+example"
+
+  iso26262:
+    title: "ISO26262"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "ISO 26262 功能安全 基本原理"
+            url: "https://www.google.com/search?q=ISO+26262+functional+safety+automotive+IC+basics"
+          - name: "ISO 26262 功能安全 关键参数"
+            url: "https://www.google.com/search?q=ISO+26262+functional+safety+automotive+IC+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "ISO 26262 功能安全 设计实例"
+            url: "https://www.google.com/search?q=ISO+26262+functional+safety+automotive+IC+design+example"
+
+  failure-analysis:
+    title: "EMMI、OB、thermal、切片、IR、decap、EDX、probe、nanoprobe"
+    sections:
+      - title: 设计要点
+        items:
+          - name: "失效分析手段 基本原理"
+            url: "https://www.google.com/search?q=EMMI+OB+thermal+decap+EDX+nanoprobe+failure+analysis+IC+basics"
+          - name: "失效分析手段 关键参数"
+            url: "https://www.google.com/search?q=EMMI+OB+thermal+decap+EDX+nanoprobe+failure+analysis+IC+key+specifications"
+      - title: 参考资料
+        items:
+          - name: "失效分析手段 设计实例"
+            url: "https://www.google.com/search?q=EMMI+OB+thermal+decap+EDX+nanoprobe+failure+analysis+IC+design+example"

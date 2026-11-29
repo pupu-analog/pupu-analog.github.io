@@ -10,5 +10,5 @@ active_menu: layout
 ---
 
 <div class="guide-home">
-  {% book_sections layout_sections %}
+  {% book_sections layout_sections_v2 %}
 </div>

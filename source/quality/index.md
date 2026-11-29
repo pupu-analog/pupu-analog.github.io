@@ -10,5 +10,5 @@ active_menu: quality
 ---
 
 <div class="guide-home">
-  {% wiki_sections tbd_sections %}
+  {% book_sections quality_sections %}
 </div>

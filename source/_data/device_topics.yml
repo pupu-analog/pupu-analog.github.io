@@ -1,0 +1,320 @@
+# 器件工艺页落地页配置（与书籍页布局一致：多个子分类，每个分类多个条目）
+# 条目 id 对应 source/device-process/<id>.md 页面。
+
+topics:
+  resistor:
+    title: "电阻"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "电阻 基本原理"
+            url: "https://www.google.com/search?q=IC+resistor+integrated+circuit+basics"
+          - name: "电阻 关键参数"
+            url: "https://www.google.com/search?q=IC+resistor+integrated+circuit+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "电阻 设计实例"
+            url: "https://www.google.com/search?q=IC+resistor+integrated+circuit+design+example"
+
+  capacitor:
+    title: "电容"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "电容 基本原理"
+            url: "https://www.google.com/search?q=IC+capacitor+integrated+circuit+basics"
+          - name: "电容 关键参数"
+            url: "https://www.google.com/search?q=IC+capacitor+integrated+circuit+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "电容 设计实例"
+            url: "https://www.google.com/search?q=IC+capacitor+integrated+circuit+design+example"
+
+  bjt:
+    title: "BJT"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "BJT 基本原理"
+            url: "https://www.google.com/search?q=BJT+bipolar+junction+transistor+IC+basics"
+          - name: "BJT 关键参数"
+            url: "https://www.google.com/search?q=BJT+bipolar+junction+transistor+IC+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "BJT 设计实例"
+            url: "https://www.google.com/search?q=BJT+bipolar+junction+transistor+IC+design+example"
+
+  cmos:
+    title: "CMOS"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "CMOS 基本原理"
+            url: "https://www.google.com/search?q=CMOS+transistor+device+physics+basics"
+          - name: "CMOS 关键参数"
+            url: "https://www.google.com/search?q=CMOS+transistor+device+physics+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "CMOS 设计实例"
+            url: "https://www.google.com/search?q=CMOS+transistor+device+physics+design+example"
+
+  native-mos:
+    title: "native mos"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "native mos 基本原理"
+            url: "https://www.google.com/search?q=native+MOS+transistor+device+basics"
+          - name: "native mos 关键参数"
+            url: "https://www.google.com/search?q=native+MOS+transistor+device+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "native mos 设计实例"
+            url: "https://www.google.com/search?q=native+MOS+transistor+device+design+example"
+
+  lvt:
+    title: "lvt(复用高压drift)"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "lvt 基本原理"
+            url: "https://www.google.com/search?q=LVT+low+voltage+transistor+high+voltage+drift+device+basics"
+          - name: "lvt 关键参数"
+            url: "https://www.google.com/search?q=LVT+low+voltage+transistor+high+voltage+drift+device+key+specifications"
+          - name: "复用高压 drift 结构说明"
+            url: "/device-process/hv-mos/"
+      - title: "参考资料"
+        items:
+          - name: "lvt 设计实例"
+            url: "https://www.google.com/search?q=LVT+low+voltage+transistor+high+voltage+drift+device+design+example"
+
+  hv-mos:
+    title: "高压MOS"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "高压MOS 基本原理"
+            url: "https://www.google.com/search?q=high+voltage+MOS+transistor+drift+region+device+basics"
+          - name: "高压MOS 关键参数"
+            url: "https://www.google.com/search?q=high+voltage+MOS+transistor+drift+region+device+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "高压MOS 设计实例"
+            url: "https://www.google.com/search?q=high+voltage+MOS+transistor+drift+region+device+design+example"
+
+  zenze:
+    title: "zenze"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "zenze 基本原理"
+            url: "https://www.google.com/search?q=zener+diode+semiconductor+device+basics"
+          - name: "zenze 关键参数"
+            url: "https://www.google.com/search?q=zener+diode+semiconductor+device+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "zenze 设计实例"
+            url: "https://www.google.com/search?q=zener+diode+semiconductor+device+design+example"
+
+  power-diode:
+    title: "power diode"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "power diode 基本原理"
+            url: "https://www.google.com/search?q=power+diode+semiconductor+device+basics"
+          - name: "power diode 关键参数"
+            url: "https://www.google.com/search?q=power+diode+semiconductor+device+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "power diode 设计实例"
+            url: "https://www.google.com/search?q=power+diode+semiconductor+device+design+example"
+
+  schottky-diode:
+    title: "肖特基二极管"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "肖特基二极管 基本原理"
+            url: "https://www.google.com/search?q=Schottky+diode+semiconductor+device+basics"
+          - name: "肖特基二极管 关键参数"
+            url: "https://www.google.com/search?q=Schottky+diode+semiconductor+device+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "肖特基二极管 设计实例"
+            url: "https://www.google.com/search?q=Schottky+diode+semiconductor+device+design+example"
+
+  jfet:
+    title: "JFET"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "JFET 基本原理"
+            url: "https://www.google.com/search?q=JFET+junction+field+effect+transistor+basics"
+          - name: "JFET 关键参数"
+            url: "https://www.google.com/search?q=JFET+junction+field+effect+transistor+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "JFET 设计实例"
+            url: "https://www.google.com/search?q=JFET+junction+field+effect+transistor+design+example"
+
+  bcd:
+    title: "BCD"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "BCD 基本原理"
+            url: "https://www.google.com/search?q=BCD+bipolar+CMOS+DMOS+process+technology+basics"
+          - name: "BCD 关键参数"
+            url: "https://www.google.com/search?q=BCD+bipolar+CMOS+DMOS+process+technology+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "BCD 设计实例"
+            url: "https://www.google.com/search?q=BCD+bipolar+CMOS+DMOS+process+technology+design+example"
+
+  dti:
+    title: "DTI"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "DTI 基本原理"
+            url: "https://www.google.com/search?q=deep+trench+isolation+DTI+semiconductor+process+basics"
+          - name: "DTI 关键参数"
+            url: "https://www.google.com/search?q=deep+trench+isolation+DTI+semiconductor+process+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "DTI 设计实例"
+            url: "https://www.google.com/search?q=deep+trench+isolation+DTI+semiconductor+process+design+example"
+
+  soi:
+    title: "SOI"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "SOI 基本原理"
+            url: "https://www.google.com/search?q=silicon+on+insulator+SOI+process+technology+basics"
+          - name: "SOI 关键参数"
+            url: "https://www.google.com/search?q=silicon+on+insulator+SOI+process+technology+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "SOI 设计实例"
+            url: "https://www.google.com/search?q=silicon+on+insulator+SOI+process+technology+design+example"
+
+  backend:
+    title: "后道"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "后道 基本原理"
+            url: "https://www.google.com/search?q=back+end+of+line+BEOL+semiconductor+process+basics"
+          - name: "后道 关键参数"
+            url: "https://www.google.com/search?q=back+end+of+line+BEOL+semiconductor+process+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "后道 设计实例"
+            url: "https://www.google.com/search?q=back+end+of+line+BEOL+semiconductor+process+design+example"
+
+  rdl:
+    title: "RDL"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "RDL 基本原理"
+            url: "https://www.google.com/search?q=redistribution+layer+RDL+semiconductor+process+basics"
+          - name: "RDL 关键参数"
+            url: "https://www.google.com/search?q=redistribution+layer+RDL+semiconductor+process+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "RDL 设计实例"
+            url: "https://www.google.com/search?q=redistribution+layer+RDL+semiconductor+process+design+example"
+
+  pi:
+    title: "PI(爬胶)"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "PI(爬胶) 基本原理"
+            url: "https://www.google.com/search?q=polyimide+PI+coating+semiconductor+process+basics"
+          - name: "PI(爬胶) 关键参数"
+            url: "https://www.google.com/search?q=polyimide+PI+coating+semiconductor+process+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "PI(爬胶) 设计实例"
+            url: "https://www.google.com/search?q=polyimide+PI+coating+semiconductor+process+design+example"
+
+  tddb:
+    title: "TDDB"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "TDDB 基本原理"
+            url: "https://www.google.com/search?q=TDDB+time+dependent+dielectric+breakdown+semiconductor+reliability+basics"
+          - name: "TDDB 关键参数"
+            url: "https://www.google.com/search?q=TDDB+time+dependent+dielectric+breakdown+semiconductor+reliability+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "TDDB 设计实例"
+            url: "https://www.google.com/search?q=TDDB+time+dependent+dielectric+breakdown+semiconductor+reliability+design+example"
+
+  hci:
+    title: "HCI"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "HCI 基本原理"
+            url: "https://www.google.com/search?q=hot+carrier+injection+HCI+MOS+reliability+basics"
+          - name: "HCI 关键参数"
+            url: "https://www.google.com/search?q=hot+carrier+injection+HCI+MOS+reliability+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "HCI 设计实例"
+            url: "https://www.google.com/search?q=hot+carrier+injection+HCI+MOS+reliability+design+example"
+
+  dibl:
+    title: "DIBL"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "DIBL 基本原理"
+            url: "https://www.google.com/search?q=DIBL+drain+induced+barrier+lowering+MOSFET+basics"
+          - name: "DIBL 关键参数"
+            url: "https://www.google.com/search?q=DIBL+drain+induced+barrier+lowering+MOSFET+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "DIBL 设计实例"
+            url: "https://www.google.com/search?q=DIBL+drain+induced+barrier+lowering+MOSFET+design+example"
+
+  nbti:
+    title: "NBTI"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "NBTI 基本原理"
+            url: "https://www.google.com/search?q=negative+bias+temperature+instability+NBTI+MOS+reliability+basics"
+          - name: "NBTI 关键参数"
+            url: "https://www.google.com/search?q=negative+bias+temperature+instability+NBTI+MOS+reliability+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "NBTI 设计实例"
+            url: "https://www.google.com/search?q=negative+bias+temperature+instability+NBTI+MOS+reliability+design+example"
+
+  soa:
+    title: "SOA(ESOA(雪崩耐量) & Switching SOA)"
+    sections:
+      - title: "ESOA（雪崩耐量）"
+        items:
+          - name: "ESOA 基本原理"
+            url: "https://www.google.com/search?q=ESOA+avalanche+energy+power+MOS+safe+operating+area+basics"
+          - name: "雪崩耐量 关键参数"
+            url: "https://www.google.com/search?q=ESOA+avalanche+energy+power+MOS+safe+operating+area+key+specifications"
+          - name: "ESOA 设计实例"
+            url: "https://www.google.com/search?q=ESOA+avalanche+energy+power+MOS+safe+operating+area+design+example"
+      - title: "Switching SOA"
+        items:
+          - name: "Switching SOA 基本原理"
+            url: "https://www.google.com/search?q=switching+SOA+power+MOS+transistor+basics"
+          - name: "Switching SOA 关键参数"
+            url: "https://www.google.com/search?q=switching+SOA+power+MOS+transistor+key+specifications"
+          - name: "Switching SOA 设计实例"
+            url: "https://www.google.com/search?q=switching+SOA+power+MOS+transistor+design+example"
+

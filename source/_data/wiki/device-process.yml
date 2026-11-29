@@ -1,13 +1,37 @@
 name: 器件工艺
 headline: 器件工艺
 tagline: 从器件物理到制造工艺的系统整理
-description: 整理 MOS 器件、制造工艺、版图与可靠性相关资料与阅读笔记。
+description: 整理器件、工艺与非理想性相关资料与阅读笔记。
 route:
   path: /device-process/
 navigation:
   tree:
     '总览':
       - index
-      - device-notes
+    '器件':
+      - resistor
+      - capacitor
+      - bjt
+      - cmos
+      - native-mos
+      - lvt
+      - hv-mos
+      - zenze
+      - power-diode
+      - schottky-diode
+      - jfet
+    '工艺':
+      - bcd
+      - dti
+      - soi
+      - backend
+      - rdl
+      - pi
+    '非理想性':
+      - tddb
+      - hci
+      - dibl
+      - nbti
+      - soa
 listing:
   order: 4

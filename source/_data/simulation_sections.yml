@@ -1,0 +1,44 @@
+# 仿真页配置（/simulation/）
+# 布局同书籍页：每个分类一组条目，每条独占一行；条目链接到站内 md 落地页 /simulation/<id>/。
+
+sections:
+  - key: virtuoso
+    title: "virtuoso"
+    items:
+      - name: "specture -RF"
+        url: /simulation/specture-rf/
+      - name: "High-Z check"
+        url: /simulation/high-z-check/
+      - name: "aging simulation"
+        url: /simulation/aging-simulation/
+      - name: "ESD simulation"
+        url: /simulation/esd-simulation/
+      - name: "Latch-Up simulation"
+        url: /simulation/latch-up-simulation/
+      - name: "polas"
+        url: /simulation/polas/
+      - name: "SOA check"
+        url: /simulation/soa-check/
+      - name: "EM/RMIR simulation"
+        url: /simulation/em-rmir-simulation/
+      - name: "spice model include"
+        url: /simulation/spice-model-include/
+      - name: "simulation debug"
+        url: /simulation/simulation-debug/
+
+  - key: veriloga
+    title: "veriloga"
+    items: []
+
+  - key: verilog-rtl
+    title: "verilog/rtl"
+    items: []
+
+  - key: mode
+    title: "mode"
+    items:
+      - name: "BSIM model"
+        url: /simulation/bsim-model/
+      - name: "spice model"
+        url: /simulation/spice-model/
+

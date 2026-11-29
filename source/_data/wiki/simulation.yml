@@ -1,13 +1,28 @@
 name: 仿真
 headline: 仿真
 tagline: 电路仿真、建模与验证方法
-description: 整理 EDA 仿真工具、行为级建模与验证方法相关资料。
+description: 整理 Virtuoso 仿真、Verilog-A 与 RTL、器件模型相关资料。
 route:
   path: /simulation/
 navigation:
   tree:
     '总览':
       - index
-      - simulation-notes
+    'virtuoso':
+      - specture-rf
+      - high-z-check
+      - aging-simulation
+      - esd-simulation
+      - latch-up-simulation
+      - polas
+      - soa-check
+      - em-rmir-simulation
+      - spice-model-include
+      - simulation-debug
+    'veriloga': []
+    'verilog/rtl': []
+    'mode':
+      - bsim-model
+      - spice-model
 listing:
   order: 6

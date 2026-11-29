@@ -1,13 +1,32 @@
 name: 质量
 headline: 质量
-tagline: 设计验证与质量方法
-description: 整理设计评审、仿真验证、可靠性与质量方法相关资料。
+tagline: 可靠性与质量方法
+description: 整理可靠性试验、标准测试、良率提高、零缺陷设计、功能安全与失效分析相关资料。
 route:
   path: /quality/
 navigation:
   tree:
     '总览':
       - index
-      - quality-notes
+    '可靠性试验':
+      - chip-reliability-test
+      - package-reliability-test
+    '标准测试':
+      - esd-test
+      - latch-up-test
+      - emc-test
+      - iso76373
+    '良率提高':
+      - yield-data-analysis
+    '零缺陷设计':
+      - mim-mom-defect
+      - routing-short
+      - corn-defect
+      - ovst-burn-in
+      - fmea-fmeda
+    '功能安全':
+      - iso26262
+    '失效分析':
+      - failure-analysis
 listing:
   order: 7

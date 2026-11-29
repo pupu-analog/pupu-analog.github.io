@@ -1,0 +1,116 @@
+# Layout 页落地页配置（与书籍页布局一致：多个子分类，每个分类多个条目）
+# 条目 id 对应 source/layout/<id>.md 页面。
+
+topics:
+  matching:
+    title: "匹配画法(对管，电阻整列，电容阵列)"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "匹配画法(对管，电阻整列，电容阵列) 基本原理"
+            url: "https://www.google.com/search?q=IC+layout+matching+transistor+pair+resistor+capacitor+array+basics"
+          - name: "匹配画法(对管，电阻整列，电容阵列) 关键参数"
+            url: "https://www.google.com/search?q=IC+layout+matching+transistor+pair+resistor+capacitor+array+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "匹配画法(对管，电阻整列，电容阵列) 设计实例"
+            url: "https://www.google.com/search?q=IC+layout+matching+transistor+pair+resistor+capacitor+array+design+example"
+
+  non-ideal-effects:
+    title: "STI、WPE、氢化效应、应力、天线、过流能力"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "STI、WPE、氢化效应、应力、天线、过流能力 基本原理"
+            url: "https://www.google.com/search?q=IC+layout+non-ideal+effects+STI+WPE+hydrogen+stress+antenna+current+capability+basics"
+          - name: "STI、WPE、氢化效应、应力、天线、过流能力 关键参数"
+            url: "https://www.google.com/search?q=IC+layout+non-ideal+effects+STI+WPE+hydrogen+stress+antenna+current+capability+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "STI、WPE、氢化效应、应力、天线、过流能力 设计实例"
+            url: "https://www.google.com/search?q=IC+layout+non-ideal+effects+STI+WPE+hydrogen+stress+antenna+current+capability+design+example"
+
+  power-mos:
+    title: "Power FET 画法和 rdson值"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "Power FET 画法和 rdson值 基本原理"
+            url: "https://www.google.com/search?q=power+FET+layout+rdson+CMOS+transistor+basics"
+          - name: "Power FET 画法和 rdson值 关键参数"
+            url: "https://www.google.com/search?q=power+FET+layout+rdson+CMOS+transistor+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "Power FET 画法和 rdson值 设计实例"
+            url: "https://www.google.com/search?q=power+FET+layout+rdson+CMOS+transistor+design+example"
+
+  searing-pad:
+    title: "Searing(裂崩)、PAD(dummy layer)"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "Searing(裂崩)、PAD(dummy layer) 基本原理"
+            url: "https://www.google.com/search?q=IC+layout+searing+crack+PAD+dummy+layer+basics"
+          - name: "Searing(裂崩)、PAD(dummy layer) 关键参数"
+            url: "https://www.google.com/search?q=IC+layout+searing+crack+PAD+dummy+layer+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "Searing(裂崩)、PAD(dummy layer) 设计实例"
+            url: "https://www.google.com/search?q=IC+layout+searing+crack+PAD+dummy+layer+design+example"
+
+  buffer-drive:
+    title: "buffer驱动能力"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "buffer驱动能力 基本原理"
+            url: "https://www.google.com/search?q=IC+layout+buffer+drive+capability+basics"
+          - name: "buffer驱动能力 关键参数"
+            url: "https://www.google.com/search?q=IC+layout+buffer+drive+capability+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "buffer驱动能力 设计实例"
+            url: "https://www.google.com/search?q=IC+layout+buffer+drive+capability+design+example"
+
+  post-layout-netlist:
+    title: "抽后仿网标"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "抽后仿网标 基本原理"
+            url: "https://www.google.com/search?q=post+layout+simulation+netlist+extraction+IC+basics"
+          - name: "抽后仿网标 关键参数"
+            url: "https://www.google.com/search?q=post+layout+simulation+netlist+extraction+IC+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "抽后仿网标 设计实例"
+            url: "https://www.google.com/search?q=post+layout+simulation+netlist+extraction+IC+design+example"
+
+  rdl:
+    title: "RDL"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "RDL 基本原理"
+            url: "https://www.google.com/search?q=RDL+redistribution+layer+IC+layout+basics"
+          - name: "RDL 关键参数"
+            url: "https://www.google.com/search?q=RDL+redistribution+layer+IC+layout+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "RDL 设计实例"
+            url: "https://www.google.com/search?q=RDL+redistribution+layer+IC+layout+design+example"
+
+  verilog-to-schematic:
+    title: "verilog to schematic"
+    sections:
+      - title: "设计要点"
+        items:
+          - name: "verilog to schematic 基本原理"
+            url: "https://www.google.com/search?q=verilog+to+schematic+conversion+IC+basics"
+          - name: "verilog to schematic 关键参数"
+            url: "https://www.google.com/search?q=verilog+to+schematic+conversion+IC+key+specifications"
+      - title: "参考资料"
+        items:
+          - name: "verilog to schematic 设计实例"
+            url: "https://www.google.com/search?q=verilog+to+schematic+conversion+IC+design+example"
+
